@@ -34,7 +34,7 @@ Privacy Policy Generator is a simple web application that allows users to genera
 ## Screenshots
 
 ### Input Form
-<img width="1364" height="612" alt="image" src="https://github.com/user-attachments/assets/21f839ea-4400-4927-a260-00bdfd145e07" />
+<img width="1335" height="626" alt="Screenshot 2026-04-18 202327" src="https://github.com/user-attachments/assets/c34a0517-c234-4f31-92a4-ba0fcc6cab0a" />
 
 
 ### Generated Policy Output
